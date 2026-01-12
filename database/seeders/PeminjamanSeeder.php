@@ -17,6 +17,7 @@ class PeminjamanSeeder extends Seeder
             'siswa_id' => $siswa->id,
             'buku_id' => $buku->id,
             'tanggal_pinjam' => now(),
+            'status' => 'dipinjam',
             'tanggal_kembali' => now()->addDays(7),
             'denda' => 0,
         ]);
